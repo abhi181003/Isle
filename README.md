@@ -95,3 +95,7 @@ Isle works without any of these. You only lose the feature that needs it.
 ## Credits
 
 Now-playing information comes through [mediaremote-adapter](https://github.com/ejbills/mediaremote-adapter).
+
+## License
+
+[MIT](LICENSE)
