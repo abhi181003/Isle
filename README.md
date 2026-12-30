@@ -49,9 +49,21 @@ macOS doesn't let apps control Clock timers directly, so this goes through Short
 2. Add the **Start Timer** action and set its duration to the shortcut's input, in minutes.
 3. Turn on **Mirror Timer to Clock App** in Isle's menu.
 
+## Install
+
+Isle needs macOS 14.6 or later. This is an early version that has only been tried on one Apple silicon Mac so far.
+
+1. Download `Isle-1.0.zip` from the [v1.0 release](https://github.com/abhi181003/Isle/releases/tag/v1.0) and unzip it.
+2. Move Isle to your Applications folder and open it. macOS blocks it, because the app isn't notarized by Apple.
+3. Open **System Settings → Privacy & Security**, scroll down and click **Open Anyway**.
+
+You only do this once per version. After an update, macOS may also ask again for permissions such as Calendar.
+
+If you would rather not run a downloaded app, build it yourself.
+
 ## Build it
 
-There is no download yet, so you build Isle in Xcode. It runs on macOS 14.6 or later and was last built with Xcode 27.3.
+Isle was last built with Xcode 27.3.
 
 ```sh
 git clone https://github.com/abhi181003/Isle.git
@@ -94,7 +106,7 @@ Isle works without any of these. You only lose the feature that needs it.
 
 ## Credits
 
-Now-playing information comes through [mediaremote-adapter](https://github.com/ejbills/mediaremote-adapter).
+Now-playing information comes through [mediaremote-adapter](https://github.com/ejbills/mediaremote-adapter). Its license is in [ThirdPartyLicenses.txt](Isle/Resources/ThirdPartyLicenses.txt).
 
 ## License
 
